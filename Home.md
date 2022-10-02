@@ -10,3 +10,5 @@
 
 [Bitmaps](https://medium.com/sysf/bits-to-bitmaps-a-simple-walkthrough-of-bmp-image-format-765dc6857393)
 [game](http://users.atw.hu/wolf3d/)
+
+[checklist](https://github.com/aperop/school21-checklists/blob/master/ng_2_cub3d.pdf)
