@@ -12,3 +12,5 @@
 [game](http://users.atw.hu/wolf3d/)
 
 [checklist](https://github.com/aperop/school21-checklists/blob/master/ng_2_cub3d.pdf)
+
+[Ray casting (habr)](https://habr.com/ru/post/578110/)
