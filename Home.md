@@ -1,4 +1,3 @@
-#Welcome to the cub3d wiki!
 [Описание функций MLX1](https://harm-smits.github.io/42docs/libs/minilibx.html)
 
 [Описание функций MLX2](https://qst0.github.io/ft_libgfx/man_mlx.html)
